@@ -1,0 +1,14 @@
+{
+  "name": "BAZAR",
+  "short_name": "BAZAR",
+  "description": "Order from kitchens near you, or design the dish yourself.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f7fb",
+  "theme_color": "#1a37b8",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }],
+  "shortcuts": [
+    { "name": "Open the Studio", "url": "/studio" },
+    { "name": "My orders", "url": "/orders" }
+  ]
+}

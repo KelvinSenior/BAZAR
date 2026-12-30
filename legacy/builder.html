@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BAZAR — Build Your Burger</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1 class="title">BAZAR — Build</h1>
+    <div class="controls">
+      <span id="welcomeUser" style="margin-right:8px;color:#666"></span>
+      <button id="logoutBtn" class="btn">Logout</button>
+      <button id="undoBtn" class="btn">Undo</button>
+      <button id="resetBtn" class="btn">Reset</button>
+      <button id="createBtn" class="btn primary">Create Dish</button>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="stage">
+      <div id="plate" class="plate" aria-label="Plate drop zone">
+        <div class="plate-center" id="plateCenter"></div>
+      </div>
+      <div class="instructions">Drag ingredients onto the plate, then reposition them by dragging.</div>
+      <div class="stack-info">Stack: <span id="stackCount">0</span></div>
+    </section>
+
+    <section class="tray" id="tray" aria-label="Ingredient tray">
+      <div class="tray-inner">
+        <div class="ingredient" data-type="bun-bottom" data-src="assets/bun-bottom.png">
+          <img src="assets/bun-bottom.png" alt="bun bottom" loading="lazy">
+        </div>
+        <div class="ingredient" data-type="patty" data-src="assets/patty.png">
+          <img src="assets/patty.png" alt="patty" loading="lazy">
+        </div>
+        <div class="ingredient" data-type="cheese" data-src="assets/cheese.png">
+          <img src="assets/cheese.png" alt="cheese" loading="lazy">
+        </div>
+        <div class="ingredient" data-type="lettuce" data-src="assets/lettuce.png">
+          <img src="assets/lettuce.png" alt="lettuce" loading="lazy">
+        </div>
+        <div class="ingredient" data-type="tomato" data-src="assets/tomato.png">
+          <img src="assets/tomato.png" alt="tomato" loading="lazy">
+        </div>
+        <div class="ingredient" data-type="bun-top" data-src="assets/bun-top.png">
+          <img src="assets/bun-top.png" alt="bun top" loading="lazy">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">Tip: Use touch or mouse to drag. Works on mobile and desktop.</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/interactjs/dist/interact.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.3/howler.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

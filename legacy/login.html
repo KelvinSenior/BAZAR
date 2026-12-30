@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BAZAR — Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <h1 class="title">BAZAR</h1>
+    <nav style="margin-left:auto">
+      <a href="index.html" style="color:#666;text-decoration:none;font-size:14px">Home</a>
+    </nav>
+  </header>
+
+  <main class="main" style="align-items:center;justify-content:center;">
+    <section style="width:320px;background:var(--card);padding:18px;border-radius:12px;box-shadow:0 12px 30px rgba(15,15,30,0.05)">
+      <h2 style="margin-top:0">Login (simulated)</h2>
+      <form id="loginForm">
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" placeholder="e.g. Sam" style="width:100%;padding:8px;margin:8px 0;border-radius:8px;border:1px solid #e6e6ea" required>
+        <label for="avatar">Choose avatar color</label>
+        <input id="avatar" name="avatar" type="color" value="#ff6b6b" style="width:100%;height:44px;margin:8px 0;border-radius:8px;border:1px solid #e6e6ea">
+        <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:12px">
+          <button type="submit" class="btn primary">Continue</button>
+          <a class="btn" href="builder.html">Skip</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">This is a simulated login — no backend.</footer>
+
+  <script>
+    document.getElementById('loginForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const color = document.getElementById('avatar').value;
+      if(!name){ alert('Please enter your name'); return }
+      sessionStorage.setItem('bazar_user', JSON.stringify({name, color}));
+      // redirect to builder
+      location.href = 'builder.html';
+    });
+  </script>
+</body>
+</html>
